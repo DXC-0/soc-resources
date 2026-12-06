@@ -1,4 +1,4 @@
-# SOC-RESSOURCES
+# SOC-RESOURCES
 
 >Are you starting a career as a SOC analyst? Or do you simply want to get a list of the most used tools in the cyber world? This repository is made for you, whether you are a level 1 or in a more advanced branch, you will find all the resources to make your work easier. Remember, the priority is to properly detect and identify the threat, so use everything you have at hand and avoid the crisis ! In this repository, several parts, one for monitoring, the list of tools to qualify malicious activity and finally, a list of queries to carry out your threat hunting properly. I've also added news sites and courses to train you between cyber attacks, when you have time.
 
@@ -28,6 +28,7 @@
 | [FBI Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) | As the cyber threat continues to evolve, the FBI remains appreciative of those who report cyber incidents to IC3. Information reported to the FBI helps advance our investigations. |
 | [FBI Fraud Report](https://www.ic3.gov/AnnualReport/Reports/2023_IC3ElderFraudReport.pdf) | The Internet Crime Complaint Center, or IC3, is the Nation's central hub for reporting cyber crime. It is run by the FBI, the lead federal agency for investigating cyber crime. | 
 | [CISA Top Vulnerabilites](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-215a) | For the benefit of the cybersecurity community and network defenders—and to help every organization better manage vulnerabilities |
+|[VulnCheck Top 2026](https://fr.scribd.com/document/1018573427/VulnCheck-Exploit-Report) | annual report from VulnCheck on the vulnerabilities actually exploited by attackers in 2026 |
 | [Sophos Ransomware report](https://assets.sophos.com/X24WTUEQ/at/9brgj5n44hqvgsp5f5bqcps/sophos-state-of-ransomware-2025.pdf) | report on ransomware attacks, payments, and recovery costs from Sophos |
 | [SpyCloud Exposure report](https://engage.spycloud.com/rs/713-WIP-737/images/spycloud-2025-identity-exposure-report.pdf) | Annual Identity Exposure Report unveils the latest cybercrime research, including data breach, malware & identity threat trends |
 | [NIST Cybersecurity](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-236.pdf) | NIST collaborated with software developers, service providers, and users to develop secure software development guidance that is now mandatory for federal agency softwar e acquisition and use|
