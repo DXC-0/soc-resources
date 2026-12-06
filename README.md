@@ -7,7 +7,7 @@
 - [Intelligence Tools](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#mag_right-soc-intelligence-online-tools) :mag_right:
 - [Malware Samples](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#mag_right-soc-intelligence-online-tools) :space_invader:
 - [Hunting ressources](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#detective-soc-analyst---hunting-ressources) :detective:
-- [AI & Prompt Hunting]() :robot:
+- [AI & Prompt Hunting](https://github.com/DXC-0/soc-resources#robot-soc-analyst---ai--prompt-hunting) :robot:
 - [Reverse Engineering](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#computer-hammer-reverse-engineering) :computer: :hammer:
 - [Threat Maps](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#globe_with_meridians-threat-maps) :globe_with_meridians:
 - [Course / documentation](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#memo-course--documentation) :memo:
@@ -145,6 +145,7 @@
 | [SecSkills](https://github.com/trilwu/secskills/tree/main/secskills-defense/skills) | 31 defensive Claude Code skills covering the full blue team workflow |
 | [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 817 structured cybersecurity skills for AI agents |
 
+</br>
 
 ### :computer: :hammer: Reverse Engineering
 
