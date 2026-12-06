@@ -7,6 +7,7 @@
 - [Intelligence Tools](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#mag_right-soc-intelligence-online-tools) :mag_right:
 - [Malware Samples](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#mag_right-soc-intelligence-online-tools) :space_invader:
 - [Hunting ressources](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#detective-soc-analyst---hunting-ressources) :detective:
+- [AI & Prompt Hunting]() :robot:
 - [Reverse Engineering](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#computer-hammer-reverse-engineering) :computer: :hammer:
 - [Threat Maps](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#globe_with_meridians-threat-maps) :globe_with_meridians:
 - [Course / documentation](https://github.com/DXC-0/SOC-Ressources?tab=readme-ov-file#memo-course--documentation) :memo:
@@ -132,6 +133,17 @@
 | [Elastic](https://www.elastic.co/docs/solutions/security/esql-for-security/esql-threat-hunting-tutorial) | Elastic/Kibana Threat Hunting EQL examples |
 
 </br>
+
+### :robot: SOC Analyst - AI & Prompt Hunting
+
+| Website | Description |
+| --- | --- |
+| [CyberSecurityChatGPTPrompt](https://github.com/DummyKitty/Cyber-Security-chatGPT-prompt) | Early collection of role-based cybersecurity ChatGPT prompts using the cmd/Act/Prompt pattern |
+| [ESecurity](https://www.esecurityplanet.com/artificial-intelligence/10-chatgpt-prompts-l1-soc-analysts-can-use-in-their-daily-work/) | 10 ready-to-use ChatGPT prompts covering the daily L1 SOC workflow |
+| [AwesomeDFIRSkill](https://github.com/tsale/awesome-dfir-skills) | Community-driven DFIR skills for Claude and Codex, reusable triage, analysis, hunting and reporting workflows with helper files |
+| [ChatGPT-for-soc-analysts](https://www.coursera.org/learn/packt-chatgpt-for-soc-analyst-master-cyber-security-with-ai-oifkr) | Course on using ChatGPT for SOC work, alert triage, SIEM integration and incident response automation
+| [SecSkills](https://github.com/trilwu/secskills/tree/main/secskills-defense/skills) | 31 defensive Claude Code skills covering the full blue team workflow |
+| [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 817 structured cybersecurity skills for AI agents |
 
 
 ### :computer: :hammer: Reverse Engineering
