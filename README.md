@@ -222,6 +222,7 @@
 | [ProofPointBlog](https://www.proofpoint.com/us/blog/threat-insight) | The Proofpoint cybersecurity blog provides you with advanced cybersecurity intelligence and insights, threat research, and breaking cyber attack news. Get the latest news about advanced threats |
 | [r/SecurityCareerAdvice/](https://www.reddit.com/r/SecurityCareerAdvice/) | This is a place to connect those seeking to learn with those who have walked the path before. Ask your questions about cybersecurity careers here, and mentors can choose to answer as they have time |
 | [/r/netsec/](https://www.reddit.com/r/netsec/) | Join r/netsec, a community of technical information security enthusiasts, to share, discuss, and learn from the latest security content and news |
+| [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) | A live 24/7 YouTube news channel covering outages, data breaches, ransomware claims, new CVEs and CISA alerts as they happen, in plain language. |
 
 </br>
 
